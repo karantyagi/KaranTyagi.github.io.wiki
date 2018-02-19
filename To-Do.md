@@ -4,7 +4,7 @@
 - https://danielfuterman.com/stop-google-analytics-from-tracking-your-own-visits/
     for counting the number of resume downloads and links visited from ur website - basically how many views of what profile
 
-
+```sh
 <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -13,3 +13,4 @@
     <meta name="description" content="Aman Priyadarshi - Personal Portfolio" />
     <meta name="keywords" content="amaneureka, resume, portfolio, Aman Priyadarshi" />
     <meta name="author" content="amaneureka" />
+```
