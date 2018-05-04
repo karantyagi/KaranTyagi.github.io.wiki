@@ -1,4 +1,12 @@
-- bootstrap it,  make it responsive 
+# Adding more content
+
+- [ ] Computervision blog: KNow more about me - Civil services blog  
+`Add this to wiki and prepare a verbal response on this rather than writing it out - best to verbally articulate this`
+
+
+----
+
+- [ ]  make it responsive 
 - [ ] add website to linkedin, piazza, github, resume, all other places possible.
 - make google crawl this website
 - add metadata etc -SEO optimization - make it more discoverable by Google crawlers -apply IR concepts
