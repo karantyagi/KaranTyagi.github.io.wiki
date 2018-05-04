@@ -1,5 +1,5 @@
 - bootstrap it,  make it responsive 
-- [] add website to linkedin, piazza, github, resume, all other places possible.
+- [ ] add website to linkedin, piazza, github, resume, all other places possible.
 - make google crawl this website
 - add metadata etc -SEO optimization - make it more discoverable by Google crawlers -apply IR concepts
 - https://danielfuterman.com/stop-google-analytics-from-tracking-your-own-visits/
