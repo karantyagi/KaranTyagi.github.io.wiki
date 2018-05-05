@@ -1,12 +1,11 @@
 # Adding more content
 
+- [ ] `ADD TO WEBSITE & PROJECT FOLDER - CONTENT from txt file`
+
 - [ ] Computervision blog: Know more about me - Civil services SOP 
 `Add this to wiki and prepare a verbal response on this rather than writing it out - best to verbally articulate this`
 
 ----
-
-- [ ] `ADD TO WEBSITE & PROJECT FOLDER - CONTENT from txt file`
-
 
 - [ ]  make it responsive 
 - [ ] add website to linkedin, piazza, github, resume, all other places possible.
