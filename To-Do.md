@@ -5,7 +5,7 @@
 
 ----
 
-- [ ] 
+- [ ] `ADD TO WEBSITE & PROJECT FOLDER - CONTENT from txt file`
 
 
 - [ ]  make it responsive 
