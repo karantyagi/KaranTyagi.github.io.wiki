@@ -1,5 +1,7 @@
 ## Fix Mail to feature in contact page
 
+> compare with https://startbootstrap.com/template-overviews/resume/
+
 ## Adding more content
 
 - [ ] `ADD TO WEBSITE & PROJECT FOLDER - CONTENT from txt file`
