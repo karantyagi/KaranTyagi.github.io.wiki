@@ -1,4 +1,6 @@
-# Adding more content
+## Fix Mail to feature in contact page
+
+## Adding more content
 
 - [ ] `ADD TO WEBSITE & PROJECT FOLDER - CONTENT from txt file`
 
